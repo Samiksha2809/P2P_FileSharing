@@ -1,11 +1,5 @@
 # Peer to Peer File Sharing System
 
-## Data Structures Used :
-
-### Tracker side data structures :
-
-#### File Storage :
-
 ## Overview (Approach)
 
 - Tracker which is guide for every peer will handle all the requests related to commands from peer
@@ -69,7 +63,10 @@
   - As soon as client recieve first chunk successfully, file name will be moved to 2nd structure, At this time client andd tracker both will store the information that ckient can also share this file form now on.
   - When whole file download completed it will be moved to 3rd structure.
 - **Stop sharing :**
+
   - From tracker and client side file information will be removed form data structres.
+
+  ## Data Structures Used :
 
 ```c
  class fileInfo{
